@@ -17,7 +17,7 @@ import shlex
 # Parámetros de extracción PEX.
 # threshold=1 mOhm + mindelay=0 hace que prácticamente todas las redes
 # entren al análisis resistivo, evitando el filtro por defecto de 10 ohmios.
-PEX_THRESHOLD_MOHM = 1
+PEX_THRESHOLD_MOHM = 0
 PEX_MINRES_MOHM = 1000
 PEX_MINDELAY_PS = 0
 PEX_SIMPLIFY = True
