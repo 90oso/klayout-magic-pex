@@ -428,14 +428,6 @@ PEX: OK
 
 *Ejecución del macro desde KLayout.*
 
-### Imagen sugerida — Resumen final
-
-```markdown
-![Validación final LVS y PEX](docs/images/validacion_final.png)
-```
-
-> Imagen pendiente: `docs/images/validacion_final.png`
-
 ---
 
 ## Primera corrida con CIDESI_TFS20
